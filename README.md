@@ -8,4 +8,4 @@
 
 - Banco de Dados: Utilização de PostgreSQL com foco em boas práticas de versionamento de banco de dados através do Flyway.
 
-- Organização: Estruturação de código seguindo padrões de Controllers, Services e DTOs para garantir a separação de responsabilidades.
+- Organização: Estruturação de código seguindo padrões de Controllers, model, DTOs e repositories para garantir a separação de responsabilidades.
